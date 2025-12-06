@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <title>The Brudda Hub | Home (Default)</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description"
+          content="The Brudda Hub is a War Robots community site for the Ravenous Cannons × ELYSIUM clans, featuring clips, guides, and discussion.">
+    <link rel="stylesheet" href="styles/main.css">
+</head>
+<body>
+    <header>
+        <div class="brand-lockup">
+            <div class="brand-mini">
+                <span class="brand-mini-line1">YoYoBrudda</span>
+                <span class="brand-mini-line2">Presents</span>
+            </div>
+            <div class="brand-main">
+                <h1>The Brudda Hub</h1>
+                <h2>Ravenous Cannons × ELYSIUM</h2>
+            </div>
+        </div>
+    </header>
+
+    <nav id="nav_menu">
+        <ul>
+            <li>
+                <a href="index.html" class="current">Home</a>
+                <ul>
+                    <li><a href="index.html" class="current">Default Home (Static)</a></li>
+                    <li><a href="beta.html">Beta Home (Dynamic)</a></li>
+                </ul>
+            </li>
+            <li><a href="hall-of-fame.html">Hall of Fame</a></li>
+            <li><a href="discussion.html">Discussion</a></li>
+            <li><a href="clips.html">Clips</a></li>
+            <li><a href="partners.html">Partners</a></li>
+            <li><a href="merch.html">Merchandise</a></li>
+            <li><a href="guides.html">Guides</a></li>
+            <li><a href="resources.html" class="lastitem">Other Resources</a></li>
+        </ul>
+    </nav>
+
+    <main class="static-main">
+        <!-- Background image area with content over the top -->
+        <section class="static-hero">
+            <img src="img/war_robots.jpg"
+                 alt="War Robots themed artwork used as a backdrop for The Brudda Hub."
+                 class="static-hero-image">
+
+            <!-- Optional subtle overlay so text cards stay readable -->
+            <div class="static-hero-overlay"></div>
+
+            <div class="static-hero-inner">
+                <!-- Center column: main content -->
+                <div class="home-main-column">
+                    <section class="panel" id="welcome">
+                        <h2>Welcome &amp; Intro</h2>
+                        <p>
+                            Welcome to <strong>The Brudda Hub</strong>, the home base for the
+                            Ravenous Cannons × ELYSIUM War Robots community and the YoYoBrudda
+                            YouTube channel.
+                        </p>
+                        <p>
+                            This site gathers our clips, guides, events, and running jokes in
+                            one place so clan members and visitors can quickly find what they need.
+                        </p>
+                    </section>
+
+                    <section class="panel" id="rules">
+                        <h2>Rules</h2>
+                        <ul>
+                            <li>Be respectful – no harassment, racism, or hate speech.</li>
+                            <li>Keep public channels game-related; move drama to private messages.</li>
+                            <li>Do not cheat, exploit bugs, or share hacks.</li>
+                            <li>NSFW content is not allowed on the site or in official chats.</li>
+                            <li>Help new players when you can and hype your squad’s good plays.</li>
+                        </ul>
+                    </section>
+
+                    <section class="panel" id="trending">
+                        <h2>Trending</h2>
+                        <p>
+                            This section highlights what is currently getting attention in the
+                            community. Items will be updated over time as the game changes.
+                        </p>
+                        <ul>
+                            <li>Latest balance breakdown video posted on the channel.</li>
+                            <li>Current clan event or internal tournament.</li>
+                            <li>Featured community build that is performing well in the meta.</li>
+                        </ul>
+                    </section>
+
+                    <section class="panel" id="ramen-tribute">
+                        <h2>In Honor of Ramen</h2>
+                        <p>
+                            This corner of the hub is dedicated to Ramen – a mix of real memories
+                            and clan lore, told the way they would have liked it: with stories,
+                            screenshots, and ridiculous plays.
+                        </p>
+                        <ul>
+                            <li><strong>Derek</strong> – the original version of the Ramen legend.</li>
+                            <li><strong>UE Derek</strong> – the “ultimate evolution” of Derek energy.</li>
+                            <li>
+                                <strong>Community Contributions</strong> – moments where Ramen made
+                                our games better, from clutch saves to cursed RNG.
+                            </li>
+                        </ul>
+                    </section>
+                </div>
+
+                <!-- Right column: Beta promo card -->
+                <aside class="beta-promo">
+                    <div class="beta-promo-inner">
+                        <img src="img/new_ad.png"
+                             alt="New!"
+                             class="beta-badge">
+                        <h2>Check out our Beta Page!</h2>
+                        <p class="beta-text">
+                            The Beta Home is a work-in-progress version of this site with
+                            animated sections, a hero banner, and a more “game launcher” feel.
+                        </p>
+                        <a class="beta-button" href="beta.html">Go to Beta Home</a>
+                        <p class="beta-small">
+                            Prefer simple and calm? Stay on this default page or come back here
+                            any time from the Beta Home link at the top.
+                        </p>
+                    </div>
+                </aside>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; <span id="year"></span> YoYoBrudda. All rights reserved.</p>
+        <p>
+            Contact:
+            <a href="mailto:yoyobruddawr@gmail.com">yoyobruddawr@gmail.com</a>
+        </p>
+    </footer>
+
+    <script>
+        document.getElementById('year').textContent = new Date().getFullYear();
+    </script>
+</body>
+</html>

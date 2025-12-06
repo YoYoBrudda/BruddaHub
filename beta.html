@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <title>The Brudda Hub | Home (Beta)</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description"
+          content="Beta Home for The Brudda Hub, featuring an animated hero section, featured clips, and quick links for War Robots players.">
+    <link rel="stylesheet" href="styles/main.css">
+</head>
+<body class="beta-home">
+
+    <!-- Top strip: back to default page -->
+    <div class="beta-top-strip">
+        <a href="index.html" class="beta-back-link">
+            &larr; Don’t like it? Go back to the Default Page!
+        </a>
+    </div>
+
+    <header>
+        <div class="brand-lockup beta-brand">
+            <div class="brand-mini">
+                <span class="brand-mini-line1">YoYoBrudda</span>
+                <span class="brand-mini-line2">Presents</span>
+            </div>
+            <div class="brand-main">
+                <h1>The Brudda Hub</h1>
+                <h2>Ravenous Cannons × ELYSIUM</h2>
+            </div>
+        </div>
+    </header>
+
+    <!-- Same nav structure as static pages -->
+    <nav id="nav_menu">
+        <ul>
+            <li>
+                <a href="index.html" class="current">Home</a>
+                <ul>
+                    <li><a href="index.html">Default Home (Static)</a></li>
+                    <li><a href="beta.html" class="current">Beta Home (Dynamic)</a></li>
+                </ul>
+            </li>
+            <li><a href="hall-of-fame.html">Hall of Fame</a></li>
+            <li><a href="discussion.html">Discussion</a></li>
+            <li><a href="clips.html">Clips</a></li>
+            <li><a href="partners.html">Partners</a></li>
+            <li><a href="merch.html">Merchandise</a></li>
+            <li><a href="guides.html">Guides</a></li>
+            <li><a href="resources.html" class="lastitem">Other Resources</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <!-- HERO: big background + CTA buttons -->
+        <section class="beta-hero beta-animate">
+            <!-- Looped hero video -->
+            <video class="beta-hero-video" autoplay muted loop playsinline>
+                <source src="video/hero-loop.mp4" type="video/mp4">
+                <!-- If the video fails to load, the overlay + background gradient still show -->
+            </video>
+
+            <div class="beta-hero-overlay"></div>
+
+            <div class="beta-hero-content">
+                <p class="beta-eyebrow">War Robots Community Hub</p>
+                <h2>Defy the Meta. Brudda Style.</h2>
+                <p class="beta-hero-text">
+                    Explore clips, strategies, and wild RNG moments from the
+                    Ravenous Cannons × ELYSIUM clans. The Beta Home gives the
+                    hub a more dynamic, game-launcher feel.
+                </p>
+                <div class="beta-hero-actions">
+                    <a href="clips.html" class="beta-cta primary">Submit a Clip</a>
+                    <a href="https://youtube.com" target="_blank" class="beta-cta secondary">
+                        Watch Latest Video
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- The Latest cards -->
+        <section class="beta-section beta-animate" id="beta-latest">
+            <div class="beta-section-header">
+                <h3>The Latest</h3>
+                <a href="clips.html" class="beta-section-link">View all clips &rarr;</a>
+            </div>
+
+            <div class="beta-card-row">
+                <article class="beta-card">
+                    <p class="beta-card-tag">New Video</p>
+                    <h4>Patch Breakdown – Damage, Drones &amp; Debuffs</h4>
+                    <p class="beta-card-text">
+                        A math-heavy look at the newest balance patch and how it changes
+                        your hangar choices.
+                    </p>
+                    <a href="https://youtube.com" target="_blank" class="beta-card-link">
+                        Watch on YouTube
+                    </a>
+                </article>
+
+                <article class="beta-card">
+                    <p class="beta-card-tag">Community Event</p>
+                    <h4>Clip Cycle – Season 1</h4>
+                    <p class="beta-card-text">
+                        Submit your best moments, rate other pilots, and help decide
+                        what ends up in the reaction video.
+                    </p>
+                    <a href="clips.html" class="beta-card-link">Go to Clips &rarr;</a>
+                </article>
+
+                <article class="beta-card">
+                    <p class="beta-card-tag">Meta Talk</p>
+                    <h4>Trending Builds &amp; Matchups</h4>
+                    <p class="beta-card-text">
+                        A quick summary of what is currently strong, what is underrated,
+                        and which bots might be coping.
+                    </p>
+                    <a href="discussion.html" class="beta-card-link">Join Discussion &rarr;</a>
+                </article>
+            </div>
+        </section>
+
+        <!-- Explore the Hub cards -->
+        <section class="beta-section darker beta-animate" id="beta-explore">
+            <div class="beta-section-header">
+                <h3>Explore the Hub</h3>
+            </div>
+
+            <div class="beta-card-row">
+                <article class="beta-card outline">
+                    <h4>Hall of Fame</h4>
+                    <p class="beta-card-text">
+                        Check out legendary players, unforgettable matches, and the
+                        best clips gathered from our community.
+                    </p>
+                    <a href="hall-of-fame.html" class="beta-card-link">View Hall of Fame &rarr;</a>
+                </article>
+
+                <article class="beta-card outline">
+                    <h4>Guides</h4>
+                    <p class="beta-card-text">
+                        Access spreadsheets, documents, and PDFs that break down bots,
+                        weapons, and resource management.
+                    </p>
+                    <a href="guides.html" class="beta-card-link">Browse Guides &rarr;</a>
+                </article>
+
+                <article class="beta-card outline">
+                    <h4>Discussion</h4>
+                    <p class="beta-card-text">
+                        Visit the Discussion page to jump into threads about strategy,
+                        patch notes, and team coordination.
+                    </p>
+                    <a href="discussion.html" class="beta-card-link">Open Discussion &rarr;</a>
+                </article>
+            </div>
+        </section>
+
+        <!-- Ramen Spotlight -->
+        <section class="beta-section beta-animate" id="beta-ramen">
+            <div class="beta-section-header">
+                <h3>Ramen Spotlight</h3>
+            </div>
+
+            <div class="beta-spotlight">
+                <p>
+                    The Ramen Spotlight keeps the spirit of Ramen, Derek, and UE Derek
+                    alive in our matches. It highlights moments that capture their
+                    energy: clutch wins, ridiculous losses, and everything in between.
+                </p>
+                <ul>
+                    <li>Featured clip of the week that matches “Ramen energy”.</li>
+                    <li>Short community stories or quotes from clan members.</li>
+                    <li>Links back to the full tribute on the default home page.</li>
+                </ul>
+                <a href="index.html#ramen-tribute" class="beta-card-link">
+                    Read the full tribute on the Default Home &rarr;
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="beta-footer">
+        <p>&copy; <span id="year"></span> YoYoBrudda. All rights reserved.</p>
+        <p>
+            Contact:
+            <a href="mailto:yoyobruddawr@gmail.com">yoyobruddawr@gmail.com</a>
+        </p>
+    </footer>
+
+    <script>
+        // Dynamic year
+        document.getElementById('year').textContent = new Date().getFullYear();
+
+        // Simple scroll-based reveal for .beta-animate elements
+        const animatedBlocks = document.querySelectorAll('.beta-animate');
+
+        function revealOnScroll() {
+            const trigger = window.innerHeight * 0.85;
+            animatedBlocks.forEach(block => {
+                const rect = block.getBoundingClientRect();
+                if (rect.top < trigger) {
+                    block.classList.add('visible');
+                }
+            });
+        }
+
+        window.addEventListener('load', revealOnScroll);
+        document.addEventListener('scroll', revealOnScroll);
+    </script>
+</body>
+</html>

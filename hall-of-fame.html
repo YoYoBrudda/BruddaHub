@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <title>The Brudda Hub | Hall of Fame</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="styles/main.css">
+</head>
+<body class="inner-page">
+    <header>
+        <div class="brand-lockup">
+            <div class="brand-mini">
+                <span class="brand-mini-line1">YoYoBrudda</span>
+                <span class="brand-mini-line2">Presents</span>
+            </div>
+            <div class="brand-main">
+                <h1>The Brudda Hub</h1>
+                <h2>Ravenous Cannons × ELYSIUM</h2>
+            </div>
+        </div>
+    </header>
+
+    <nav id="nav_menu">
+        <ul>
+            <li class="has-submenu">
+                <a href="index.html">Home</a>
+                <ul class="submenu">
+                    <li><a href="index.html">Default Home (Static)</a></li>
+                    <li><a href="beta.html">Beta Home (Dynamic)</a></li>
+                </ul>
+            </li>
+            <li><a href="hall-of-fame.html" class="current">Hall of Fame</a></li>
+            <li><a href="discussion.html">Discussion</a></li>
+            <li><a href="clips.html">Clips</a></li>
+            <li><a href="partners.html">Partners</a></li>
+            <li><a href="merch.html">Merchandise</a></li>
+            <li><a href="guides.html">Guides</a></li>
+            <li><a href="resources.html" class="lastitem">Other Resources</a></li>
+        </ul>
+    </nav>
+
+    </ul>
+    </nav>
+
+    <main class="single-column">
+        <section class="panel">
+            <h2>Clan Overview</h2>
+            <p>
+                The Hall of Fame celebrates the pilots and clans that define the spirit of
+                Ravenous Cannons × ELYSIUM – teamwork, clutch plays, and occasional chaos.
+            </p>
+            <p>
+                Below you’ll eventually find rosters, standout pilots, and a permanent archive
+                of legendary clips.
+            </p>
+        </section>
+
+        <section class="panel">
+            <h2>Members of Clans</h2>
+            <p>
+                This table is a starting point for your clan roster. Update it with real
+                pilot names, roles, and time zones as you go.
+            </p>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Pilot Name</th>
+                        <th>IGN / Tag</th>
+                        <th>Clan</th>
+                        <th>Role</th>
+                        <th>Time Zone</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>SamplePilot</td>
+                        <td>[RC] Sample</td>
+                        <td>Ravenous Cannons</td>
+                        <td>Caller / Beacon Runner</td>
+                        <td>EST</td>
+                    </tr>
+                    <tr>
+                        <td>ExampleMain</td>
+                        <td>[ELY] Example</td>
+                        <td>ELYSIUM</td>
+                        <td>Support / Range</td>
+                        <td>PST</td>
+                    </tr>
+                    <!-- Add real members here -->
+                </tbody>
+            </table>
+        </section>
+
+        <section class="panel">
+            <h2>Hall of Fame Members</h2>
+            <p>
+                Pilots who’ve made a big impact on the community or pulled off ridiculous
+                plays can be added here with a short blurb.
+            </p>
+            <ul>
+                <li>
+                    <strong>LegendaryPilot</strong> – Known for insane beacon saves and
+                    clutch 1v4s.
+                </li>
+                <li>
+                    <strong>MathNerd</strong> – Broke the game (in a good way) by
+                    theorycrafting half the meta.
+                </li>
+                <li>
+                    <strong>SupportMain</strong> – The reason anyone survives long enough
+                    to make clips.
+                </li>
+                <!-- Add new Hall of Fame entries as the channel grows -->
+            </ul>
+        </section>
+
+        <section class="panel">
+            <h2>Hall of Fame Clips</h2>
+            <p>
+                Embed your favorite clips from YouTube here. Replace the sample video IDs
+                with your own as you add to the Hall of Fame.
+            </p>
+
+            <div class="video-grid">
+                <div class="video-card">
+                    <h3>Sample Clip #1</h3>
+                    <div class="video-wrapper">
+                        <iframe src="https://www.youtube.com/embed/VIDEO_ID_1"
+                                title="Hall of Fame Clip 1"
+                                allowfullscreen></iframe>
+                    </div>
+                    <p class="video-caption">
+                        Description of what makes this clip Hall-of-Fame-worthy.
+                    </p>
+                </div>
+
+                <div class="video-card">
+                    <h3>Sample Clip #2</h3>
+                    <div class="video-wrapper">
+                        <iframe src="https://www.youtube.com/embed/VIDEO_ID_2"
+                                title="Hall of Fame Clip 2"
+                                allowfullscreen></iframe>
+                    </div>
+                    <p class="video-caption">
+                        Another ridiculous play or teamwork moment from the clan.
+                    </p>
+                </div>
+            </div>
+
+            <p>
+                Want to submit a new Hall of Fame candidate? Use the <a href="clips.html">
+                    Clips
+                </a> section to send in your footage.
+            </p>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; <span id="year"></span> YoYoBrudda. All rights reserved.</p>
+        <p>Contact: <a href="mailto:yoyobruddawr@gmail.com">yoyobruddawr@gmail.com</a></p>
+    </footer>
+
+    <script>
+        document.getElementById('year').textContent = new Date().getFullYear();
+    </script>
+</body>
+</html>
