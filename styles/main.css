@@ -1,4 +1,4 @@
-/* Base reset-ish */
+﻿/* Base reset-ish */
 *,
 *::before,
 *::after {
@@ -276,7 +276,7 @@ header {
     gap: 1rem;
 }
 
-/* Right-side �ad� card on static home */
+/* Right-side “ad” card on static home */
 .beta-promo {
     display: flex;
     align-items: flex-start;
@@ -1127,3 +1127,168 @@ body.inner-page {
         font-size: 0.85rem;
         color: #9ca3af;
     }
+
+    /* Gold labels for the Discussion search forms */
+    body.inner-page .panel .search-form label {
+        color: #fbbf24;
+        font-weight: 600;
+    }
+
+    /*  Inner-page buttons:
+        Blue → gold trail
+    */
+    /* ======================================================
+   Inner-page buttons: blue → gold trail + synced shine
+   ====================================================== */
+
+    body.inner-page .panel button,
+    body.inner-page .search-form button,
+    body.inner-page .clip-form button,
+    body.inner-page .rating-form button {
+        position: relative;
+        overflow: hidden; /* keep shine inside the button */
+        /* Base: solid blue. Gold half of gradient is "parked" off to the right */
+        /* base: solid blue + horizontal blue→gold gradient */
+        background-color: #1a73e8;
+        background-image: linear-gradient(-72deg, /* horizontal – left to right */
+        #fbbf24 0%, /* left half blue */
+        #fbbf24 50%, #fbbf24 50%, /* right half gold */
+        #1a73e8 100% );
+        /* make the gradient large so we can slide the gold completely out of view */
+        background-size: 260% 260%;
+        background-position: 0% 0;
+        color: #ffffff; /* fallback for old browsers */
+        border-radius: 0.45rem;
+        border: 1px solid #1f3b57;
+        padding: 0.55rem 1.2rem;
+        font-weight: 600;
+        cursor: pointer;
+        outline: none;
+        transition: background-position 0.5s ease-out, transform 0.15s ease-out;
+    }
+
+        /* Text color that only flips where gold has passed */
+        body.inner-page .panel button .btn-label,
+        body.inner-page .search-form button .btn-label,
+        body.inner-page .clip-form button .btn-label,
+        body.inner-page .rating-form button .btn-label {
+            position: relative;
+            z-index: 1;
+            display: inline-block;
+            /* white (over blue) → black (over gold) */
+            background-image: linear-gradient(-72deg, #111827 0%, #111827 50%, #ffffff 50%, #ffffff 100%);
+            background-size: 260% 260%; /* match button */
+            background-position: 0% 0; /* start with the white half */
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent; /* shows the gradient instead */
+            transition: background-position 0.8s ease-out;
+        }
+
+        /* Shine streak – kept right on the gradient edge */
+        body.inner-page .panel button::before,
+        body.inner-page .search-form button::before,
+        body.inner-page .clip-form button::before,
+        body.inner-page .rating-form button::before {
+            content: "";
+            position: absolute;
+            top: -40%;
+            right: -40%; /* start off the RIGHT side now */
+            width: 60%; /* a bit wider so it fully spans */
+            height: 180%;
+            pointer-events: none;
+            border-radius: inherit;
+            /* bright, soft streak */
+            background: radial-gradient( circle at 50% 50%, rgba(255,255,255,0.9) 0, rgba(255,255,255,0.75) 20%, rgba(255,255,255,0.1) 55%, rgba(255,255,255,0.0) 80% );
+            filter: blur(1px);
+            opacity: 0;
+            transform: translateX(130%) skewX(-18deg); /* start off to the right */
+        }
+
+        /* HOVER STATE
+   - gradient edge + text gradient move together
+   - shine rides right along that edge
+   - border glow appears only near the end of the animation
+*/
+        body.inner-page .panel button:hover,
+        body.inner-page .search-form button:hover,
+        body.inner-page .clip-form button:hover,
+        body.inner-page .rating-form button:hover {
+            transform: translateY(-1px);
+            /* button */
+            background-position: 100% 0; /* sweep gold from right → left */
+            animation: gold-border-pulse 1.1s ease-out forwards;
+        }
+
+            body.inner-page .panel button:hover .btn-label,
+            body.inner-page .search-form button:hover .btn-label,
+            body.inner-page .clip-form button:hover .btn-label,
+            body.inner-page .rating-form button:hover .btn-label {
+                /* label */
+                background-position: 100% 0; /* text flips in the same direction */
+            }
+
+            /* shine stays locked to the moving edge */
+            body.inner-page .panel button:hover::before,
+            body.inner-page .search-form button:hover::before,
+            body.inner-page .clip-form button:hover::before,
+            body.inner-page .rating-form button:hover::before {
+                opacity: 1;
+                animation: gold-shine-locked 0.8s ease-out;
+            }
+
+        /* pressed */
+        body.inner-page .panel button:active,
+        body.inner-page .search-form button:active,
+        body.inner-page .clip-form button:active,
+        body.inner-page .rating-form button:active {
+            transform: translateY(0);
+        }
+
+/* ---- Animations ---- */
+
+/* Shine travels exactly with the edge of the gradient */
+@keyframes gold-shine-locked {
+    0% {
+        opacity: 0;
+        transform: translateX(130%) skewX(-18deg); /* far right, invisible */
+    }
+
+    20% {
+        opacity: 0.8; /* fading in */
+        transform: translateX(0%) skewX(-18deg);
+    }
+
+    80% {
+        opacity: 0.8; /* starting to fade out */
+        transform: translateX(-160%) skewX(-18deg);
+    }
+
+    100% {
+        opacity: 0; /* fully faded off left */
+        transform: translateX(-180%) skewX(-18deg);
+    }
+}
+
+/* Border stays blue at first, then becomes glowing gold near the end */
+@keyframes gold-border-pulse {
+    0% {
+        border-color: #1f3b57;
+        box-shadow: none;
+    }
+
+    60% {
+        border-color: #1f3b57;
+        box-shadow: none;
+    }
+
+    80% {
+        border-color: #fbbf24;
+        box-shadow: 0 0 0 1px rgba(251,191,36,0.6), 0 0 10px rgba(251,191,36,0.70);
+    }
+
+    100% {
+        border-color: #fbbf24;
+        box-shadow: 0 0 0 2px rgba(251,191,36,0.9), 0 0 16px rgba(251,191,36,0.90);
+    }
+}
